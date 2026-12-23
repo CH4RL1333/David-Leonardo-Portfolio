@@ -40,6 +40,6 @@ Universidad Autónoma de Nuevo León (UANL) — Current
 ---
 
 ## 📫 Contact
-- LinkedIn: ...
-- E-mail: ...
+- LinkedIn: https://linkedin.com/in/david-leonardo-tapia-garc%C3%ADa-5a7a1738b
+- E-mail: david08tapia@gmail.com
 - GitHub: @CH4RL1333 (https://github.com/CH4RL1333)
