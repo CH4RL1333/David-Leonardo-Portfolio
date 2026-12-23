@@ -8,6 +8,9 @@
 - Environmental engineering
 - Nuclear energy
 - Robotics
+- Ethics and Human Rights
+- Sustainability
+- Clean energies
   
 ---
 
