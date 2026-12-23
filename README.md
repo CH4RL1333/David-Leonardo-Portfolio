@@ -1,7 +1,7 @@
 # David Leonardo - Engineering portfolio
 
 - Mechatronics Engineering student in Universidad Autónoma de Nuevo León (UANL)  
-- Semester: 3 | Expected graduation: 2030
+- Semester: 4 | Expected graduation: 2030
 
 # Interested in
 - Research
